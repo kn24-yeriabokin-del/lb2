@@ -1,0 +1,49 @@
+gigit/* Скидання стилів браузера */
+* {
+  margin: 0;
+  padding: 0;
+  border: none;
+  box-sizing: border-box;
+}
+
+/* Висота всього екрану */
+body {
+  height: 100vh;
+}
+
+/* Хедер */
+.header {
+  background-color: lightblue;
+  height: 30vh;
+  display: flex;
+  justify-content: flex-start; /* по горизонталі вліво */
+  align-items: center;         /* по вертикалі центр */
+  padding-left: 20px;          /* щоб текст не прилипав */
+}
+
+/* Основна частина */
+.main {
+  background-color: lightgreen;
+  height: 40vh;
+  display: flex;
+  justify-content: center;  /* по горизонталі центр */
+  align-items: center;      /* по вертикалі центр */ 
+}
+
+/* Футер */
+.footer {
+  background-color: lightcoral;
+  height: 30vh;
+  display: flex;
+  justify-content: flex-end; /* по горизонталі вправо */
+  align-items: center;       /* по вертикалі центр */
+  padding-right: 20px;
+}
+
+/* Стиль для тексту */
+.text {
+  font-size: 24px;          /* обов’язково розмір */
+  color: #222;              /* обов’язково колір */
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
